@@ -95,7 +95,8 @@ public enum Version {
     // 26.1.1-26.1.2 has same protocol number
     V26_2(776, "26.2"),
     V26_3(777, "26.3"),
-    V26_4(778, "26.4");
+    V26_4(778, "26.4"),
+    V26_4_1(779, "26.4.1");
 
     private static final Map<Integer, Version> VERSION_MAP;
     private static final Version MAX;
